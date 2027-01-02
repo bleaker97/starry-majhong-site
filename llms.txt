@@ -15,7 +15,7 @@ Status: coming soon to the App Store. Last checked against the game: 2 January 2
 - Fairness: tiles are shuffled at random. At every level, computer players see only what a person in their seat could see.
 - Price: free, with ads between rounds. Marbles can be bought. The odds of every box are shown before purchase. Stars and marbles can't be exchanged for money or prizes.
 - Starry Pass (optional subscription): US$3.99 a month or US$33.99 a year in the US; other countries differ. No forced ads, 30 marbles and a box every day, 3 extra marbles a hand, detailed reviews of all past hands. The monthly plan adds marbles and boxes every month; the yearly plan gives one bundle at purchase and at each yearly renewal.
-- Privacy: the app doesn't ask to track the player and doesn't use the device's advertising ID. Ads are requested as not personalised (npa: true). Sharing anonymous hands is off until the player says yes.
+- Privacy: the app doesn't ask to track the player and doesn't use the device's advertising ID. Ads are requested as not personalized (npa: true). Sharing anonymous hands is off until the player says yes.
 - Devices: iPhone and iPad, iOS or iPadOS 15.0 or later.
 - Support: support@starrymahjong.com
 
