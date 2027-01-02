@@ -3,185 +3,233 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Starry Mahjong Privacy Policy</title>
-<style>
-  :root { --bg:#fbfaf7; --fg:#1d2433; --muted:#5b6475; --line:#e3e0d8; --accent:#2f4b8f; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#12151c; --fg:#e8eaf0; --muted:#9aa3b5; --line:#2a2f3b; --accent:#8fb0ff; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif; }
-  main { max-width:44rem; margin:0 auto; padding:2rem 16px 4rem; }
-  h1 { font-size:1.7rem; margin:0 0 .25rem; }
-  h2 { font-size:1.15rem; margin:2rem 0 .5rem; }
-  p, li { margin:.5rem 0; }
-  .muted { color:var(--muted); font-size:.92rem; }
-  hr { border:0; border-top:1px solid var(--line); margin:3rem 0; }
-  a { color:var(--accent); }
-</style>
+<title>Starry Mahjong: 4-player mahjong for iPhone and iPad</title>
+<meta name="description" content="Real 4-player mahjong for iPhone and iPad. Hong Kong or Casual rules, private rooms with friends, and a tutorial that teaches a whole hand.">
+<link rel="canonical" href="https://starrymahjong.com/">
+<link rel="alternate" hreflang="en" href="https://starrymahjong.com/">
+<link rel="alternate" hreflang="zh-Hant" href="https://starrymahjong.com/zh-hant/">
+<link rel="alternate" hreflang="zh-Hans" href="https://starrymahjong.com/zh-hans/">
+<link rel="alternate" hreflang="x-default" href="https://starrymahjong.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Starry Mahjong: 4-player mahjong for iPhone and iPad">
+<meta property="og:description" content="Real 4-player mahjong for iPhone and iPad. Hong Kong or Casual rules, private rooms with friends, and a tutorial that teaches a whole hand.">
+<meta property="og:url" content="https://starrymahjong.com/">
+<meta property="og:image" content="https://starrymahjong.com/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Starry Mahjong",
+  "alternateName": [
+   "星星麻將",
+   "星星麻将"
+  ],
+  "url": "https://starrymahjong.com/",
+  "image": "https://starrymahjong.com/assets/icon.png",
+  "description": "Real 4-player mahjong for iPhone and iPad. Hong Kong or Casual rules, private rooms with friends, and a tutorial that teaches a whole hand.",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "iOS 15.0 or later, iPadOS 15.0 or later",
+  "inLanguage": [
+   "en",
+   "zh-Hant",
+   "zh-Hans"
+  ],
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "How do I learn 4-player mahjong from scratch?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Start with the tutorial. Josie plays one whole hand with you and explains each step. Then play Casual rules on Easy with hints on, and look things up in the rulebook."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can I play Hong Kong mahjong online with friends?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Open a private room and send your friends the code. It plays by the rules you have chosen, Hong Kong or Casual. With fewer than four people, computer players fill the empty seats."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can I play mahjong alone or offline?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. You can play alone against three computer players, and those hands work without a connection. Rooms and the friend list need the internet."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is this the tile-matching solitaire game?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. This is the game for four players, where you draw and discard to build a winning hand."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Are the tiles fair, or does the computer cheat?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "The tiles are shuffled at random. Computer players can’t see your tiles or the ones still to be drawn. A harder level plays better; it doesn’t get better tiles."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Which rules and languages does it have?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Casual rules, and Hong Kong rules with a 3 fan minimum. The game reads in English, Traditional Chinese and Simplified Chinese, and the tiles are called in Cantonese, Mandarin or English."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Is it free, and does it have ads?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "It is free, with ads between rounds. Starry Pass takes away the forced ads."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What does Starry Pass include?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No forced ads, 30 marbles and a box every day, 3 extra marbles a hand, and detailed reviews of all your past hands. The monthly plan adds marbles and boxes every month. The yearly plan gives one bundle when you subscribe and at each yearly renewal. It renews until you cancel in your App Store account."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Which devices does it run on?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "iPhone and iPad with iOS or iPadOS 15 or later."
+    }
+   }
+  ]
+ }
+]
+</script>
 </head>
 <body>
-<main id="top">
-
-<h1>Starry Mahjong Privacy Policy</h1>
-<p class="muted">Last updated: 2 January 2027, app version 1.3.0. <a href="#zh">繁體中文</a></p>
-
-<p>Starry Mahjong ("the app", "we") is a mahjong game you play against the computer or, if you like, with friends. This page explains what the app does with your information. In short: <strong>the app never asks who you are. It keeps a copy of your game progress on our server and, only if you say yes, shares anonymous hands and a few details of how you use the app, to help improve the game. If you add friends or play in a friend room, they can see your name in the game and a few figures about your play. From version 1.3.0 the iPhone and iPad app shows ads from Google that are not personalised, and sells marbles and the Starry Pass through the App Store. We don't sell your information.</strong></p>
-
-<h2>What stays on your device</h2>
-<p>Your game is saved on your phone: stars, marbles, level, shop items, daily missions, settings, statistics, and a log of the hands you played. Deleting the app or using "Reset progress" in Settings removes it from the phone. What the server receives is below.</p>
-
-<h2>What we collect</h2>
-<p>The app never asks for your real name, email, precise location, address book, photos, microphone or camera. It contains no analytics or tracking tools. It does contain Google's advertising software (see Ads). When your phone is online, it sends three things to our server:</p>
-<ul>
-<li><strong>A progress copy.</strong> The app signs in with an anonymous account (a random id, shown in Settings &gt; Manage data as your Player ID) and keeps a copy of your game progress with it: marbles, stars, level, packs, collected sets, items you own, your equipped theme, your recent marble changes, hands, wins and games played, your rules, difficulty and language choices, the app version and your platform (Android, iOS or web). We use it to check the game's economy, to fix problems you report, and to send you gifts. So that deleting and reinstalling the app keeps the same Player ID on the same device, the app keeps this account's sign-in on the device: on iPhone and iPad in the Keychain, on that device only and never in iCloud; on Android as a sign-in code made by scrambling the device's Android ID one way, so the Android ID itself is never sent or stored. It follows you to another device only if you use a transfer code: Settings can make a one-time code that moves your progress and Player ID. The code works once and expires after 10 minutes.</li>
-<li><strong>Anonymous hands</strong>, when "Help improve the game" is on (it is off until you say yes: the app asks once, when a hand starts, and you can change your answer at any time in Settings &gt; Manage data). For each hand you finish or leave early: the tiles dealt, the moves, the result and score, your rules and difficulty, the app version and the day it was played. These carry no account id, Player ID or device id; hands from one launch of the app share a random id that changes each time the app starts. Only hands that start while it is on are shared; hands played before you said yes, or while it was off, are never sent. We use them to tune the computer players and the difficulty levels.</li>
-<li><strong>How you use the app</strong>, also only when "Help improve the game" is on. Items marked "with the anonymous hands" travel in those hands and carry no id; the rest are kept with your progress copy, so "Delete my server data" removes them. We use them to see where the game is hard to follow, to fix bugs and to fit the layout to more screens.
-<ul>
-<li>How long you take to choose each discard and each claim, rounded to a tenth of a second (with the anonymous hands).</li>
-<li>Whether hints were shown and whether you followed them (with the anonymous hands).</li>
-<li>If you leave a hand early, which of your turns you left on and whether it was your turn, a claim or the others' turn (with the anonymous hands); how far you got in the tutorial, or the step you skipped at.</li>
-<li>How many days you have played, how many sessions, total minutes and rough session lengths, never the times of day.</li>
-<li>Which shop items you opened or previewed, and how many times.</li>
-<li>Short error messages from the app, with the file and line, to help us fix bugs; no stack traces or personal content.</li>
-<li>Your screen size, pixel density, platform and major OS version; no device name, model or browser string.</li>
-</ul></li>
-</ul>
-<p>We don't sell this information or use it to choose ads for you. It goes only to the services that store or process it for us (Google Firebase and Cloudflare) and, for the parts described below, to Google AdMob, Apple and the friends you play with.</p>
-
-<h2>Friends and friend rooms</h2>
-<p>Adding friends and playing in rooms are optional. So that a friend can find you, the game sends your name in the game and the details below to our server each time it starts, even if you never open Friends. Nobody can search for them: another player needs your Player ID or a room code.</p>
-<ul>
-<li><strong>What your friends see.</strong> The name you typed in the game, your picture, Player ID, rank and level, up to three figures from your collection, and your play figures: games and hands played, hands won, highest fan, biggest win and figures collected. They also see whether you are online or at a table. A player you send a friend request to sees your name before answering. You can use any name; please don't use your real one if you'd rather not share it.</li>
-<li><strong>What our server keeps.</strong> With your Player ID: the details above, your friend list, open requests, players you blocked, gifts, and invitations to a room. An unanswered request is removed after 30 days and an invitation after 10 minutes. If someone reports a player's name, we keep the report, with that name, so we can look at it. If several new accounts seem to be made only to send gifts, the server keeps a note of that too.</li>
-<li><strong>Friend rooms.</strong> Our server introduces the phones to each other. The moves of the game then pass between the players' phones through Cloudflare's network. The other players in a room see your name and picture, and their phones receive your Player ID, even if they are not on your friend list. After a hand, our server counts the marbles and points you got that day, so the daily limit holds, and which friends you played with. If a pair of accounts looks like it is trading wins, it keeps a note that we may look at. The note changes nothing in the game by itself.</li>
-</ul>
-<p>You can block a player, or report a name, from the friend list or from a friend request. There is no chat.</p>
-
-<h2>Ads</h2>
-<p>From version 1.3.0 the iPhone and iPad app shows ads from Google AdMob: a full-screen ad after some finished games, and ads you choose to watch for a reward. The app asks Google for ads that are not personalised. It does not ask to track you and does not use your device's advertising ID.</p>
-<p>To deliver and count ads and to prevent fraud, Google's software in the app receives your IP address (which shows your rough location, such as your city), an identifier for this app on your device, your device type, system version and language, which ads you saw or tapped, and performance and crash information about its own software. Google handles this under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>; see also <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. When you watch an ad for a reward, the app gives Google your Player ID, a random code that does not say who you are, so that Google can confirm to our server that the ad was watched. Our server keeps a record that the reward was given to your Player ID, so that it is paid once. To report an ad, use Settings &gt; Report an ad.</p>
-
-<h2>Purchases</h2>
-<p>From version 1.3.0, marbles and the Starry Pass subscription can be bought on iPhone and iPad through Apple's in-app purchase. Apple takes the payment; we never see your name, your card or your Apple Account. To add what you bought and to handle renewals and refunds, our server keeps a record of each purchase with your Player ID: Apple's transaction number, what was bought, when, how many bought marbles you have, the packs bought with them, and until when a pass runs. "Delete my server data" does not remove these purchase records, because refunds, support questions and tax records need them. They are kept for as long as those need them and hold no name or contact details. To ask about a purchase, email us with your Player ID.</p>
-
-<h2>Feedback you send</h2>
-<p>If you use Feedback, Report or Report an ad, we receive your message, your name in the game, Player ID, rank, table rules and language, the app version and whether you play on iOS or Android, and, only if you leave the boxes ticked, a picture of the game's screen and the hand you were playing. If you add your email address, we use it only to answer you.</p>
-
-<h2>Internet use</h2>
-<p>The game, including its voices and sounds, is fully contained in the app and plays without a connection. Ads, purchases and playing with friends need one. The progress copy, hands and usage details are sent when a connection is available, through Google Firebase (Google Cloud, United States), which stores them for us under <a href="https://firebase.google.com/support/privacy">Firebase's privacy and security terms</a>. Like any internet connection, the server sees your IP address while it answers; we don't store it with your data, though Google may keep it briefly in its own service logs.</p>
-<p>Friends, friend rooms, purchase checks, feedback and the backup of your progress run on Cloudflare (United States and other countries), which stores and carries them for us under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>. Cloudflare sees your IP address while you are connected and may keep it briefly in its own service logs. We don't store it with your data. The other players' phones don't see it.</p>
-
-<h2>Deleting your data</h2>
-<p>Settings &gt; Manage data &gt; "Delete my server data" removes your progress copy, the usage details kept with it, any unclaimed gifts, your feedback, your friend list, waiting invitations, the friend-room counts and notes, and the anonymous account from the server, and gives you a new Player ID. You also leave every friend's list at once. A player who blocked you keeps your Player ID on their own block list, and a request you sent that the other player declined can stay for up to 30 days with the name you had then. Shared hands, including the think times, hints and early exits in them, can't be deleted, because nothing in them links them to you. Purchase records are kept (see Purchases); bought marbles you haven't spent belong to the deleted account and are lost. Deleting your data does not cancel a Starry Pass: cancel it in your Apple Account's subscriptions. Data held by Google for ads or by Apple for purchases is deleted through them. Turning off "Help improve the game" stops new hands and usage details from being sent, clears the usage details counted on your phone, and removes them from your progress copy the next time it is sent. To ask about your data, email us with your Player ID.</p>
-
-<h2>How long we keep it</h2>
-<p>The progress copy, with the usage details kept with it, is kept, and carries over to later versions of the app, until you delete it (turning the switch off removes the usage details). Anonymous hands, including their think times, hints and early exits, are kept for as long as they help balance the game.</p>
-
-<h2>Backups</h2>
-<p>Settings has a backup feature that saves your progress as a file, or as text you can copy. You choose where it goes, for example your files or a message to yourself. We do not receive it. "Send play data" in Manage data works the same way: it makes a file of your hand log, which we receive only if you choose to email it to us.</p>
-
-<h2>Google Play</h2>
-<p>If you install the app from Google Play, Google handles the download and may collect information under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. We don't receive that information from Google beyond anonymous install statistics shown to developers in Play Console.</p>
-
-<h2>App Store</h2>
-<p>If you install the app from the App Store, Apple handles the download and may collect information under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. We don't receive that information beyond anonymous statistics shown to developers in App Store Connect.</p>
-
-<h2>Stars, marbles and boxes</h2>
-<p>The game uses "stars" as a score and "marbles" as an in-game currency. They have no real-world value and can never be cashed out, sold or exchanged for anything outside the game. Stars cannot be bought. Marbles can be earned by playing and, from version 1.3.0, bought. Packs give random items; the odds are shown before you buy or open one. Nothing in the app involves real-money gambling.</p>
-
-<h2>Children</h2>
-<p>The app is not directed to children under 13. The progress copy, usage details and shared hands are game data without a real name or contact details. The one name we keep is the one typed in the game, and only friends, players you ask to be friends and players in the same friend room see it. Ads are limited to those Google rates suitable for teens or a wider audience. Purchases can be limited or need approval through the device's Screen Time and Family Sharing settings. If you believe a child's progress copy should be removed, use "Delete my server data" or email us with the Player ID.</p>
-
-<h2>Your choices in the United States</h2>
-<p>We don't sell your information, and because the ads are not personalised we don't share it for advertising based on what you do in other apps and websites. You can see your Player ID in Settings &gt; Manage data, delete your data there, or email us to ask for a copy or a correction.</p>
-
-<h2>Changes</h2>
-<p>If a future version collects other data, we will update this policy first. The date at the top shows when it last changed.</p>
-
-<h2>Contact</h2>
-<p>Questions: <strong><a href="mailto:trayerstudio.dev@gmail.com">trayerstudio.dev@gmail.com</a></strong></p>
-
-<hr id="zh">
-
-<div lang="zh-Hant">
-<h1>Starry Mahjong 私隱政策</h1>
-<p class="muted">最後更新:2027 年 1 月 2 日,應用程式版本 1.3.0。<a href="#top">English</a></p>
-
-<p>Starry Mahjong(「本應用程式」、「我們」)是一款麻雀遊戲,你可以與電腦對局,也可以選擇與好友對局。本頁說明本應用程式如何處理你的資料。簡單來說:<strong>本應用程式不會詢問你的身分。它會在我們的伺服器保存一份遊戲進度副本;只有在你同意後,它才會分享匿名牌局及少量使用情況,幫助改善遊戲。如你加好友或在好友房間對局,對方會看到你在遊戲中的名字和少量對局數據。由 1.3.0 版起,iPhone 和 iPad 版會顯示 Google 的非個人化廣告,並透過 App Store 出售彈珠和星星通行證。我們不會出售你的資料。</strong></p>
-
-<h2>儲存在你裝置上的資料</h2>
-<p>你的遊戲儲存在你的手機上,包括星星、彈珠、等級、商店物品、每日任務、設定、統計資料及牌局記錄。刪除本應用程式或在「設定」中選擇「重設進度」即可從手機清除。伺服器收到的資料見下文。</p>
-
-<h2>我們收集的資料</h2>
-<p>本應用程式不會索取你的真實姓名、電郵、準確位置、通訊錄、相片、麥克風或相機,也不含分析或追蹤工具。它含有 Google 的廣告軟件(見「廣告」)。手機連上網絡時,它會向我們的伺服器傳送三種資料:</p>
-<ul>
-<li><strong>進度副本。</strong>本應用程式以匿名帳戶登入(一個隨機代號,在「設定」&gt;「管理資料」中顯示為你的玩家代號),並以此保存一份遊戲進度副本:彈珠、星星、等級、卡包、收集的套組、擁有的物品、使用中的主題、最近的彈珠變動、已玩的牌局、勝局及場數、你選擇的規則、難度和語言、應用程式版本及平台(Android、iOS 或網頁)。我們用它來檢查遊戲經濟、修正你回報的問題,以及向你送出禮物。為了讓你在同一部裝置刪除並重新安裝本應用程式後仍保留同一個玩家代號,本應用程式會把這個帳戶的登入資料留在裝置上:iPhone 和 iPad 存於鑰匙圈,只限這部裝置,不會同步到 iCloud;Android 則把裝置的 Android ID 經單向轉換成登入碼,Android ID 本身不會被傳送或儲存。只有使用轉移代碼,這些資料才會跟著你到其他裝置:「設定」可以產生一個一次性代碼,轉移你的進度和玩家代號。代碼只能使用一次,10 分鐘後失效。</li>
-<li><strong>匿名牌局</strong>,在「幫助改善遊戲」開啟時傳送(在你同意之前不會開啟:應用程式會在牌局開始時詢問一次,你可隨時在「設定」&gt;「管理資料」更改)。每局完結或中途離開後:發牌、每一步、結果和得分、你的規則和難度、應用程式版本及遊玩日期。這些資料不含帳戶代號、玩家代號或裝置代號;同一次開啟應用程式的牌局共用一個隨機代號,每次重新開啟都會更換。只有在開啟期間開始的牌局才會分享;在你同意之前或關閉期間所玩的牌局永不傳送。我們用它來調整電腦玩家和各難度。</li>
-<li><strong>使用情況</strong>,同樣只在「幫助改善遊戲」開啟時傳送。標明「隨匿名牌局傳送」的項目會放在這些牌局中,不含任何代號;其餘項目與你的進度副本一併保存,因此「刪除我的伺服器資料」會將它們刪除。我們用它們來了解遊戲哪裏難以理解、修正問題,以及讓版面配合更多螢幕。
-<ul>
-<li>每次打牌及每次吃碰槓決定所用的時間,以十分之一秒計(隨匿名牌局傳送)。</li>
-<li>是否顯示提示及你是否跟隨提示(隨匿名牌局傳送)。</li>
-<li>如你中途離開牌局,離開時是你的第幾巡,以及當時是輪到你、吃碰槓決定還是其他玩家的回合(隨匿名牌局傳送);教學進行到哪一步或在哪一步跳過。</li>
-<li>你遊玩的日數、次數、總分鐘數及大約每次時長,不包括時間點。</li>
-<li>你在商店開啟或預覽過哪些物品及次數。</li>
-<li>程式錯誤的簡短訊息及檔案行數,用於修正問題;不含堆疊或個人內容。</li>
-<li>螢幕尺寸、像素密度、平台及作業系統主版本;不含裝置名稱、型號或瀏覽器字串。</li>
-</ul></li>
-</ul>
-<p>我們不會出售這些資料,也不會用它來為你挑選廣告。資料只會交給代我們保存或處理的服務(Google Firebase 和 Cloudflare),以及下文所述部分涉及的 Google AdMob、Apple 和與你對局的好友。</p>
-
-<h2>好友與好友房間</h2>
-<p>加好友和在房間對局都是自選的。為了讓好友找到你,遊戲每次啟動時會把你在遊戲中的名字和以下資料傳送到我們的伺服器,即使你從未開啟「好友」。其他玩家無法搜尋到你,必須有你的玩家代號或房間代碼。</p>
-<ul>
-<li><strong>好友看到的資料。</strong>你在遊戲中輸入的名字、頭像、玩家代號、段位和等級、最多三個你收藏的公仔,以及你的對局數據:場數、局數、勝局、最高番數、最大贏額和已收集的公仔數目。他們也會看到你是否在線或正在對局。收到你好友邀請的玩家,在回覆前也會看到你的名字。你可以使用任何名字;如不想透露真實姓名,請不要使用。</li>
-<li><strong>伺服器保存的資料。</strong>與你的玩家代號一併保存:以上資料、好友名單、未回覆的邀請、你封鎖的玩家、禮物,以及房間邀請。未獲回覆的好友邀請會在 30 天後刪除,房間邀請則在 10 分鐘後刪除。如有人舉報某玩家的名字,我們會保存該舉報和該名字以便查看。如多個新帳戶看似只為送禮而開設,伺服器也會留下記錄。</li>
-<li><strong>好友房間。</strong>我們的伺服器會讓各部手機互相連接,之後的每一步會經 Cloudflare 的網絡在玩家的手機之間傳送。同一房間的其他玩家即使不在你的好友名單上,也會看到你的名字和頭像,他們的手機亦會收到你的玩家代號。每局之後,伺服器會記下你當天獲得的彈珠和分數(以計算每日上限),以及你與哪些好友對局。如兩個帳戶看似互相讓牌,伺服器會留下記錄供我們查看;記錄本身不會改變遊戲中的任何事。</li>
-</ul>
-<p>你可以在好友名單或好友邀請中封鎖玩家或舉報名字。遊戲沒有聊天功能。</p>
-
-<h2>廣告</h2>
-<p>由 1.3.0 版起,iPhone 和 iPad 版會顯示 Google AdMob 的廣告:部分對局結束後的全螢幕廣告,以及你自選觀看以換取獎勵的廣告。本應用程式只向 Google 要求非個人化廣告,不會要求追蹤你,也不會使用你裝置的廣告識別碼。</p>
-<p>為了投放和計算廣告以及防止詐騙,應用程式內的 Google 軟件會收到你的 IP 位址(可顯示大概位置,例如所在城市)、本應用程式在你裝置上的識別碼、裝置類型、系統版本和語言、你看過或點按過的廣告,以及該軟件本身的效能和當機資料。Google 會按其<a href="https://policies.google.com/privacy">私隱權政策</a>處理;另見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作應用程式的資料</a>。你觀看廣告換取獎勵時,本應用程式會把你的玩家代號(一個不會透露你身分的隨機代號)交給 Google,讓 Google 向我們的伺服器確認廣告已播放。我們的伺服器會記錄獎勵已發給你的玩家代號,確保只發一次。如要回報廣告,請用「設定」&gt;「回報廣告」。</p>
-
-<h2>購買</h2>
-<p>由 1.3.0 版起,iPhone 和 iPad 上可以透過 Apple 的 App 內購買來買彈珠和訂閱星星通行證。付款由 Apple 處理;我們不會看到你的姓名、付款卡或 Apple 帳戶。為了加入你買的東西,以及處理續訂和退款,我們的伺服器會連同你的玩家代號保存每次購買的記錄:Apple 的交易編號、買了甚麼、時間、你有多少購買的彈珠、用這些彈珠買的牌包,以及通行證的到期日。「刪除我的伺服器資料」不會移除這些購買記錄,因為退款、查詢和稅務記錄都需要它們。這些記錄只會在有需要的期間保存,不包含姓名或聯絡資料。如要查詢某次購買,請附上你的玩家代號電郵給我們。</p>
-
-<h2>你傳送的意見</h2>
-<p>如你使用「意見」、「回報」或「回報廣告」,我們會收到你的訊息、遊戲中的名字、玩家代號、段位、規則和語言、應用程式版本,以及你使用 iOS 還是 Android;只有在你保留勾選時,才會收到遊戲畫面的截圖和你當時的牌局。如你附上電郵地址,我們只會用來回覆你。</p>
-
-<h2>網絡使用</h2>
-<p>遊戲(包括語音和音效)已完整內建於應用程式中,無需網絡即可遊玩。廣告、購買和與好友對局則需要網絡。進度副本、牌局和使用情況會在有網絡時,透過 Google Firebase(Google Cloud,美國)傳送,並依 <a href="https://firebase.google.com/support/privacy">Firebase 的私隱及安全條款</a>代我們保存。和任何網絡連線一樣,伺服器回應時會看到你的 IP 位址;我們不會把它和你的資料一併保存,但 Google 可能會在其服務記錄中短暫保留。</p>
-<p>好友、好友房間、購買核對、意見和進度備份在 Cloudflare(美國及其他國家)上運作,Cloudflare 依<a href="https://www.cloudflare.com/privacypolicy/">其私隱政策</a>代我們保存和傳送這些資料。連線期間 Cloudflare 會看到你的 IP 位址,並可能在其服務記錄中短暫保留;我們不會把它和你的資料一併保存,其他玩家的手機也看不到。</p>
-
-<h2>刪除你的資料</h2>
-<p>「設定」&gt;「管理資料」&gt;「刪除我的伺服器資料」會從伺服器刪除你的進度副本、與其一併保存的使用情況、未領取的禮物、你傳送的意見、好友名單、未處理的邀請、好友房間的計數和記錄,以及匿名帳戶,並給你新的玩家代號。你也會立即從所有好友的名單中移除。如有玩家封鎖了你,你的玩家代號會留在對方的封鎖名單上;如對方拒絕了你發出的好友邀請,該邀請連同你當時的名字最多可保留 30 天。已分享的牌局(包括其中的思考時間、提示使用和中途離開)無法刪除,因為其中沒有任何資料能連結到你。購買記錄會保留(見「購買」);未用完的購買彈珠屬於已刪除的帳戶,會一併失去。刪除資料不會取消星星通行證,請在 Apple 帳戶的「訂閱」中取消。Google 就廣告、Apple 就購買所持有的資料,須向它們要求刪除。關閉「幫助改善遊戲」後不會再傳送新的牌局和使用情況,手機上累計的使用情況會被清除,並會在下次傳送時從你的進度副本中刪除。如對你的資料有疑問,請附上你的玩家代號電郵給我們。</p>
-
-<h2>保存期限</h2>
-<p>進度副本(連同與其一併保存的使用情況)會一直保存,並沿用到本應用程式之後的版本,直至你刪除它為止(關閉開關會刪除使用情況)。匿名牌局(包括其中的思考時間、提示使用和中途離開)會在有助平衡遊戲期間保存。</p>
-
-<h2>備份</h2>
-<p>「設定」中的備份功能可將你的進度儲存為檔案或可複製的文字。你可自行選擇存放位置,例如檔案或傳給自己的訊息。我們不會收到備份。「管理資料」中的「傳送牌局資料」也一樣:它會把你的牌局記錄製成檔案,只有你選擇電郵給我們時,我們才會收到。</p>
-
-<h2>Google Play</h2>
-<p>若你從 Google Play 安裝本應用程式,Google 會處理下載,並可能依據 <a href="https://policies.google.com/privacy">Google 私隱權政策</a>收集資料。除了在 Play Console 向開發者顯示的匿名安裝統計外,我們不會從 Google 收到這些資料。</p>
-
-<h2>App Store</h2>
-<p>若你從 App Store 安裝本應用程式,Apple 會處理下載,並可能依據 <a href="https://www.apple.com/legal/privacy/">Apple 私隱政策</a>收集資料。除了在 App Store Connect 向開發者顯示的匿名統計外,我們不會收到這些資料。</p>
-
-<h2>星星、彈珠和盒子</h2>
-<p>遊戲使用「星星」作為分數,「彈珠」作為遊戲內貨幣。兩者沒有現實價值,永遠不能兌換現金、出售或換取遊戲以外的任何東西。星星不能購買。彈珠可以從對局中賺取,由 1.3.0 版起也可以購買。牌包會隨機給出物品,購買或打開前會顯示機率。應用程式內沒有任何真錢賭博。</p>
-
-<h2>兒童</h2>
-<p>本應用程式並非針對 13 歲以下兒童。進度副本、使用情況和已分享的牌局都是遊戲資料,不含真實姓名或聯絡方式。我們保存的唯一名字,是玩家在遊戲中輸入的名字,只有好友、收到你好友邀請的玩家和同一好友房間的玩家看得到。廣告只限 Google 評為適合青少年或更廣泛觀眾的類別。你可以透過裝置的「螢幕使用時間」和「家人共享」設定限制購買或要求批准。如你認為應刪除某位兒童的進度副本,請使用「刪除我的伺服器資料」,或附上玩家代號電郵給我們。</p>
-
-<h2>美國用戶的選擇</h2>
-<p>我們不會出售你的資料;由於廣告並非個人化,我們也不會為了跨應用程式或網站的廣告而分享你的資料。你可以在「設定」&gt;「管理資料」查看玩家代號、刪除資料,或電郵我們索取副本或要求更正。</p>
-
-<h2>更改</h2>
-<p>若日後版本收集其他資料,我們會先更新本政策。頂部日期顯示最後更新時間。</p>
-
-<h2>聯絡</h2>
-<p>如有疑問:<strong><a href="mailto:trayerstudio.dev@gmail.com">trayerstudio.dev@gmail.com</a></strong></p>
+<header class="sky">
+<nav aria-label="Language">
+<span aria-current="page">English</span>
+<a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+<a href="zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+</nav>
+<div class="top">
+<img class="icon" src="assets/icon.png" width="96" height="96" alt="">
+<h1>Starry Mahjong</h1>
+<p class="lede">Real 4-player mahjong for iPhone and iPad. Play a quick hand against the computer, or open a private room with friends and family.</p>
+<!-- At release: replace this line with the App Store button (link and Apple's badge), on all three pages -->
+<p class="store">Coming soon to the App Store</p>
 </div>
-
+<img src="assets/table-en.webp" width="1640" height="757" alt="A hand in play: four seats, the discards in the middle and your tiles along the bottom">
+</header>
+<main>
+<section class="two">
+<div>
+<h2>Already play?</h2>
+<p>Pick Hong Kong rules with a 3 fan minimum, or Casual rules for a relaxed game. The game counts the fan and shows how each hand scored.</p>
+<ul>
+<li>Four levels, from Easy to Extreme</li>
+<li>Tiles called in Cantonese, Mandarin or English</li>
+<li>Solo hands work offline</li>
+<li>Bigger tiles and higher contrast in Settings</li>
+</ul>
+</div>
+<img src="assets/win-en.webp" width="1640" height="757" alt="A winning hand with its fan listed and the stars each player wins or pays" loading="lazy">
+</section>
+<section class="two jade">
+<div>
+<h2>New to mahjong?</h2>
+<p>Josie plays your first hand with you and explains it from the first tile. When you’re ready, open a room, send the code and play with friends. The computer takes any empty seat.</p>
+<ul>
+<li>Hints while you play</li>
+<li>A rulebook in English and Chinese</li>
+<li>Hand Review shows what else you could have discarded</li>
+</ul>
+</div>
+<img src="assets/room-en.webp" width="1640" height="757" alt="A private room with its six-character code and four players seated" loading="lazy">
+</section>
+<section>
+<h2>Fair and private</h2>
+<div class="three">
+<p><strong>The tiles are shuffled at random.</strong> At every level, the computer players see only what a person in their seat could see.</p>
+<p><strong>You don’t give a real name or an email.</strong> The app doesn’t ask to track you, and its ads are not personalised.</p>
+<p><strong>Box odds are shown before you buy.</strong> Stars and marbles are for play only. They can’t be exchanged for money or prizes.</p>
+</div>
+</section>
+<section class="mint">
+<h2>Free to play, with ads</h2>
+<div class="wide">
+<p>Ads come between rounds. You can also buy marbles, which go on boxes and looks for your table.</p>
+<p>Starry Pass is optional: no forced ads, 30 marbles and a box every day, 3 extra marbles a hand, and detailed reviews of all your past hands. In the US it is $3.99 a month or $33.99 a year. The App Store shows the price in your country.</p>
+</div>
+</section>
+<section>
+<h2>Questions</h2>
+<div class="faq">
+<details>
+<summary>How do I learn 4-player mahjong from scratch?</summary>
+<p>Start with the tutorial. Josie plays one whole hand with you and explains each step. Then play Casual rules on Easy with hints on, and look things up in the rulebook.</p>
+</details>
+<details>
+<summary>Can I play Hong Kong mahjong online with friends?</summary>
+<p>Yes. Open a private room and send your friends the code. It plays by the rules you have chosen, Hong Kong or Casual. With fewer than four people, computer players fill the empty seats.</p>
+</details>
+<details>
+<summary>Can I play mahjong alone or offline?</summary>
+<p>Yes. You can play alone against three computer players, and those hands work without a connection. Rooms and the friend list need the internet.</p>
+</details>
+<details>
+<summary>Is this the tile-matching solitaire game?</summary>
+<p>No. This is the game for four players, where you draw and discard to build a winning hand.</p>
+</details>
+<details>
+<summary>Are the tiles fair, or does the computer cheat?</summary>
+<p>The tiles are shuffled at random. Computer players can’t see your tiles or the ones still to be drawn. A harder level plays better; it doesn’t get better tiles.</p>
+</details>
+<details>
+<summary>Which rules and languages does it have?</summary>
+<p>Casual rules, and Hong Kong rules with a 3 fan minimum. The game reads in English, Traditional Chinese and Simplified Chinese, and the tiles are called in Cantonese, Mandarin or English.</p>
+</details>
+<details>
+<summary>Is it free, and does it have ads?</summary>
+<p>It is free, with ads between rounds. Starry Pass takes away the forced ads.</p>
+</details>
+<details>
+<summary>What does Starry Pass include?</summary>
+<p>No forced ads, 30 marbles and a box every day, 3 extra marbles a hand, and detailed reviews of all your past hands. The monthly plan adds marbles and boxes every month. The yearly plan gives one bundle when you subscribe and at each yearly renewal. It renews until you cancel in your App Store account.</p>
+</details>
+<details>
+<summary>Which devices does it run on?</summary>
+<p>iPhone and iPad with iOS or iPadOS 15 or later.</p>
+</details>
+</div>
+</section>
 </main>
+<footer class="sky">
+<h2>Need help?</h2>
+<p>Write to <a href="mailto:support@starrymahjong.com">support@starrymahjong.com</a></p>
+<p><a href="privacy/">Privacy policy</a></p>
+</footer>
 </body>
 </html>
