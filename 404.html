@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Starry Mahjong</title>
+<script>
+  // A friend's link (/add/SM-AB12CD) has no file of its own on a static site: open the add page with that ID.
+  const m = /^\/add\/SM-?([0-9A-Z]{6})\/?$/i.exec(location.pathname);
+  if (m) location.replace('/add/?id=SM-' + m[1].toUpperCase());
+</script>
+<style>
+  :root { --bg:#fbfaf7; --fg:#1d2433; --muted:#5b6475; --line:#e3e0d8; --accent:#1f7a5c; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#12151c; --fg:#e8eaf0; --muted:#9aa3b5; --line:#2a2f3b; --accent:#2c9a76; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif; }
+  main { max-width:28rem; margin:0 auto; padding:3rem 20px; text-align:center; }
+  h1 { font-size:1.5rem; margin:0 0 1.5rem; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Page not found 找不到頁面</h1>
+<p><a href="/">Starry Mahjong 星星麻將</a></p>
+</main>
+</body>
+</html>
