@@ -41,8 +41,17 @@ li img { flex: none; width: 44px; height: 44px; padding: 7px; border-radius: 50%
 .three strong { display: block; font-size: 20px; line-height: 1.35; margin-bottom: 4px; }
 .wide { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 18px 56px; margin-top: 16px; }
 .droid p { margin: 14px 0 22px; max-width: 42em; }
-.droid .store { text-decoration: none; color: #3d2b00; }
-.droid .store img { display: inline-block; vertical-align: middle; margin-right: 10px; }
+.droid a { color: var(--cream); }
+.droid input, .droid button { font: inherit; border: 0; border-radius: 14px; min-height: 54px; }
+.droid input { width: 22em; max-width: 100%; margin: 0 8px 12px 0; padding: 12px 18px; background: #fff; color: var(--ink); }
+.droid ::placeholder { color: #5d7068; opacity: 1; }
+.droid button { cursor: pointer; font-weight: 800; }
+.droid input:focus-visible, .droid button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.droid small { display: block; margin-top: 6px; font-size: 14px; color: #b9cbc3; }
+.droid .trap { position: absolute; left: -9999px; width: 1px; }
+#beta-sent, #beta-failed { display: none; scroll-margin-top: 120px; font-weight: 700; }
+#beta-sent:target, #beta-failed:target { display: block; }
+#beta-sent:target ~ form { display: none; }
 .faq { margin-top: 14px; }
 details { border-bottom: 1px solid #c9ddd2; }
 summary { cursor: pointer; padding: 15px 0; font-weight: 800; font-size: 19px; line-height: 1.4; }

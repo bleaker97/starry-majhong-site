@@ -169,14 +169,6 @@
 </div>
 <img src="../assets/room-zh-hans.webp" width="1640" height="757" alt="私人房间：六个字的房间代码，四位玩家已入座" loading="lazy">
 </section>
-<section>
-<h2>公平，也尊重隐私</h2>
-<div class="three">
-<p><img class="pic" src="../assets/i-tiles.webp" width="192" height="96" alt=""><strong>公平洗牌</strong> 每副牌都是随机洗好的。无论哪个难度，电脑只看到真人坐在同一个位置能看到的牌。</p>
-<p><img class="pic" src="../assets/i-leaf.webp" width="96" height="96" alt=""><strong>不用注册账户</strong> 无需提供真实姓名或邮箱就可以玩。游戏亦不会要求追踪你。</p>
-<p><img class="pic" src="../assets/i-box.webp" width="96" height="96" alt=""><strong>机率清楚列明</strong> 购买前可查看每种盒子的机率。星星和弹珠只供游戏内玩乐，不能兑换金钱或奖品。</p>
-</div>
-</section>
 <section class="mint">
 <h2>免费下载，免费玩</h2>
 <div class="wide">
@@ -184,11 +176,27 @@
 <p><img class="pic" src="../assets/i-pass.webp" width="134" height="96" alt="">想玩得更尽兴，可以自由选购星星通行证：每天送 30 粒弹珠和一个盒子，每局多得 3 粒弹珠，还可以详细回顾以往每一局牌。美国价格为每月 3.99 美元或每年 33.99 美元，其他地区以 App Store 显示的价格为准。</p>
 </div>
 </section>
+<section>
+<h2>公平，也尊重隐私</h2>
+<div class="three">
+<p><strong>公平洗牌</strong> 每副牌都是随机洗好的。无论哪个难度，电脑只看到真人坐在同一个位置能看到的牌。</p>
+<p><strong>不用注册账户</strong> 无需提供真实姓名或邮箱就可以玩。游戏亦不会要求追踪你。</p>
+<p><strong>机率清楚列明</strong> 购买前可查看每种盒子的机率。星星和弹珠只供游戏内玩乐，不能兑换金钱或奖品。</p>
+</div>
+</section>
 <section class="jade droid">
 <div>
 <h2>使用 Android？</h2>
-<p>Android 版正在 Google Play 进行测试。想参加的话，请电邮告诉我们你在 Google Play 使用的 Google 账户电邮地址，以及你身处的国家或地区。加入名单后，我们会把安装链接传给你。设备需使用 Android 7.0 或以上版本。你的电邮地址只会用于这次测试。</p>
-<a class="store" href="mailto:support@starrymahjong.com?subject=%E7%94%B3%E8%AF%B7%E5%8F%82%E5%8A%A0%20Android%20%E6%B5%8B%E8%AF%95&amp;body=Google%20%E8%B4%A6%E6%88%B7%E7%94%B5%E9%82%AE%EF%BC%9A%0A%E5%9B%BD%E5%AE%B6%E6%88%96%E5%9C%B0%E5%8C%BA%EF%BC%9A"><img src="../assets/paperplane.svg" width="32" height="32" alt="">电邮申请参加测试</a>
+<p id="beta-sent" role="status">收到了，多谢！加入名单后，我们会把安装链接传给你。</p>
+<p id="beta-failed" role="alert">未能送出。请再试一次，或发邮件至 <a href="mailto:support@starrymahjong.com">support@starrymahjong.com</a></p>
+<form action="https://starry-site.starry-mahjong.workers.dev/android-beta" method="post">
+<p>Android 版正在 Google Play 进行测试。请留下你在 Google Play 使用的 Google 账户邮箱地址，加入名单后，我们会把安装链接传给你。</p>
+<input type="hidden" name="lang" value="zh-hans">
+<input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="你的 Google 账户邮箱地址" aria-label="你的 Google 账户邮箱地址">
+<button class="store">申请参加测试</button>
+<small>设备需使用 Android 7.0 或以上版本。你的邮箱地址只会用于这次测试。</small>
+</form>
 </div>
 </section>
 <section>

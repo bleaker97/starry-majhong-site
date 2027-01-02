@@ -169,14 +169,6 @@
 </div>
 <img src="../assets/room-zh-hant.webp" width="1640" height="757" alt="私人房間：六個字的房間代碼，四位玩家已入座" loading="lazy">
 </section>
-<section>
-<h2>公平，也尊重私隱</h2>
-<div class="three">
-<p><img class="pic" src="../assets/i-tiles.webp" width="192" height="96" alt=""><strong>公平洗牌</strong> 每副牌都是隨機洗好的。無論哪個難度，電腦只看到真人坐在同一個位置能看到的牌。</p>
-<p><img class="pic" src="../assets/i-leaf.webp" width="96" height="96" alt=""><strong>不用註冊帳戶</strong> 無需提供真實姓名或電郵就可以玩。遊戲亦不會要求追蹤你。</p>
-<p><img class="pic" src="../assets/i-box.webp" width="96" height="96" alt=""><strong>機率清楚列明</strong> 購買前可查看每種盒子的機率。星星和彈珠只供遊戲內玩樂，不能兌換金錢或獎品。</p>
-</div>
-</section>
 <section class="mint">
 <h2>免費下載，免費玩</h2>
 <div class="wide">
@@ -184,11 +176,27 @@
 <p><img class="pic" src="../assets/i-pass.webp" width="134" height="96" alt="">想玩得更盡興，可以自由選購星星通行證：每天送 30 粒彈珠和一個盒子，每局多得 3 粒彈珠，還可以詳細回顧以往每一局牌。美國價格為每月 3.99 美元或每年 33.99 美元，其他地區以 App Store 顯示的價格為準。</p>
 </div>
 </section>
+<section>
+<h2>公平，也尊重私隱</h2>
+<div class="three">
+<p><strong>公平洗牌</strong> 每副牌都是隨機洗好的。無論哪個難度，電腦只看到真人坐在同一個位置能看到的牌。</p>
+<p><strong>不用註冊帳戶</strong> 無需提供真實姓名或電郵就可以玩。遊戲亦不會要求追蹤你。</p>
+<p><strong>機率清楚列明</strong> 購買前可查看每種盒子的機率。星星和彈珠只供遊戲內玩樂，不能兌換金錢或獎品。</p>
+</div>
+</section>
 <section class="jade droid">
 <div>
 <h2>使用 Android？</h2>
-<p>Android 版正在 Google Play 進行測試。想參加的話，請電郵告訴我們你在 Google Play 使用的 Google 帳戶電郵地址，以及你身處的國家或地區。加入名單後，我們會把安裝連結傳給你。裝置需使用 Android 7.0 或以上版本。你的電郵地址只會用於這次測試。</p>
-<a class="store" href="mailto:support@starrymahjong.com?subject=%E7%94%B3%E8%AB%8B%E5%8F%83%E5%8A%A0%20Android%20%E6%B8%AC%E8%A9%A6&amp;body=Google%20%E5%B8%B3%E6%88%B6%E9%9B%BB%E9%83%B5%EF%BC%9A%0A%E5%9C%8B%E5%AE%B6%E6%88%96%E5%9C%B0%E5%8D%80%EF%BC%9A"><img src="../assets/paperplane.svg" width="32" height="32" alt="">電郵申請參加測試</a>
+<p id="beta-sent" role="status">收到了，多謝！加入名單後，我們會把安裝連結傳給你。</p>
+<p id="beta-failed" role="alert">未能送出。請再試一次，或電郵至 <a href="mailto:support@starrymahjong.com">support@starrymahjong.com</a></p>
+<form action="https://starry-site.starry-mahjong.workers.dev/android-beta" method="post">
+<p>Android 版正在 Google Play 進行測試。請留下你在 Google Play 使用的 Google 帳戶電郵地址，加入名單後，我們會把安裝連結傳給你。</p>
+<input type="hidden" name="lang" value="zh-hant">
+<input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="你的 Google 帳戶電郵地址" aria-label="你的 Google 帳戶電郵地址">
+<button class="store">申請參加測試</button>
+<small>裝置需使用 Android 7.0 或以上版本。你的電郵地址只會用於這次測試。</small>
+</form>
 </div>
 </section>
 <section>

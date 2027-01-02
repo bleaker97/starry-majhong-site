@@ -169,14 +169,6 @@
 </div>
 <img src="assets/room-en.webp" width="1640" height="757" alt="A private room with its six-character code and four players seated" loading="lazy">
 </section>
-<section>
-<h2>Fair and private</h2>
-<div class="three">
-<p><img class="pic" src="assets/i-tiles.webp" width="192" height="96" alt=""><strong>Honest dealing</strong> The tiles are shuffled at random. Even at the hardest level, the computer players see only what a person in their seat would see.</p>
-<p><img class="pic" src="assets/i-leaf.webp" width="96" height="96" alt=""><strong>No sign-up needed</strong> You don’t need a real name or an email to play. The app doesn’t ask to track you.</p>
-<p><img class="pic" src="assets/i-box.webp" width="96" height="96" alt=""><strong>Odds shown up front</strong> You can see the odds for every box before you buy. Stars and marbles are just for play and can’t be exchanged for money or prizes.</p>
-</div>
-</section>
 <section class="mint">
 <h2>Free to play</h2>
 <div class="wide">
@@ -184,11 +176,27 @@
 <p><img class="pic" src="assets/i-pass.webp" width="134" height="96" alt="">If you’d like a little more, Starry Pass is completely optional. It gives you 30 marbles and a box every day, plus 3 extra marbles a hand, and opens up detailed reviews of all your past hands. In the US it’s $3.99 a month or $33.99 a year. The App Store shows the price in your country.</p>
 </div>
 </section>
+<section>
+<h2>Fair and private</h2>
+<div class="three">
+<p><strong>Honest dealing</strong> The tiles are shuffled at random. Even at the hardest level, the computer players see only what a person in their seat would see.</p>
+<p><strong>No sign-up needed</strong> You don’t need a real name or an email to play. The app doesn’t ask to track you.</p>
+<p><strong>Odds shown up front</strong> You can see the odds for every box before you buy. Stars and marbles are just for play and can’t be exchanged for money or prizes.</p>
+</div>
+</section>
 <section class="jade droid">
 <div>
 <h2>On Android?</h2>
-<p>The Android version is in beta testing on Google Play. To ask for a place, email us the address of the Google account you use on Google Play, and tell us which country you’re in. Once you’re added, we’ll send you the link to install it. You’ll need Android 7.0 or later. We’ll only use your address for the test.</p>
-<a class="store" href="mailto:support@starrymahjong.com?subject=Android%20beta%20request&amp;body=Google%20account%20email%3A%20%0ACountry%3A%20"><img src="assets/paperplane.svg" width="32" height="32" alt="">Ask to join the beta</a>
+<p id="beta-sent" role="status">Thanks! We’ve got your address. Once you’re added, we’ll send you the link to install it.</p>
+<p id="beta-failed" role="alert">That didn’t go through. Please try again, or email us at <a href="mailto:support@starrymahjong.com">support@starrymahjong.com</a></p>
+<form action="https://starry-site.starry-mahjong.workers.dev/android-beta" method="post">
+<p>The Android version is in beta testing on Google Play. Leave the address of the Google account you use there, and we’ll send you the link to install it once you’re added.</p>
+<input type="hidden" name="lang" value="en">
+<input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="Your Google account email" aria-label="Your Google account email">
+<button class="store">Ask to join the beta</button>
+<small>You’ll need Android 7.0 or later. We’ll only use your address for the test.</small>
+</form>
 </div>
 </section>
 <section>
